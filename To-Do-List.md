@@ -1,0 +1,14 @@
+New Script To Do List:
+
+CMDB for priority setting
+Asset Query for priority setting
+Kenna to Ticketing system via API
+Kenna to Splunk API
+
+Existing Script To Do List:
+Update error handling on existing scripts
+Add parameters to further generalize:
+* Multi-threading for Asset Tagger
+* Asset Tagger
+* Bulk updater
+* Custom field 
