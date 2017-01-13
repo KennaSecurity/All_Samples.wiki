@@ -1,7 +1,7 @@
 New Script To Do List:
 
 * CMDB for priority setting
-* Asset Query for priority setting
+* Asset Query used for tagging and/or priority setting
 * Kenna to Ticketing system via API
 * Kenna to Splunk API
 
