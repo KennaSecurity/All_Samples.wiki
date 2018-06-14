@@ -1,6 +1,6 @@
 Welcome to the Kenna Security Samples wiki!
 
-These scripts are written to assist customers in automating common functions on the Kenna Security Platform or to integrate data not natively support via a Kenna Connector. Scripts use the fully documented and supported Kenna Security REST API (https://api.kennasecurity.com/introduction). These scripts wrap additional logic around the API calls and are available as SAMPLES only. They are not part of the Kenna Engineering program and do not participate in a formal ASDL. 
+These scripts are written to assist customers in automating common functions on the Kenna Security Platform or to integrate data not natively support via a Kenna Connector. Scripts use the fully documented and supported [Kenna Security REST API](https://api.kennasecurity.com/introduction). These scripts wrap additional logic around the API calls and are available as SAMPLES only. They are not part of the Kenna Engineering program and do not participate in a formal ASDL. 
 
 Most of the scripts written here are in Ruby. You can run ruby from a desktop but for scheduled jobs against your Kenna Security instance, a server space is recommended. 
 
@@ -15,15 +15,9 @@ Most of the scripts written here are in Ruby. You can run ruby from a desktop bu
 * For automation purposes, the server should be either part of the centralized scheduler process or have a scheduler on it that can be accessed by the team (windows server has a scheduler). 
 
 * Finally, the machine will need access to install ruby. 
-
-** https://www.ruby-lang.org
-** https://rubygems.org
-** https://rubyinstaller.org (for windows)
-
-Find out more about our REST API here: https://api.kennasecurity.com/introduction
+  * https://www.ruby-lang.org
+  * https://rubygems.org
+  * https://rubyinstaller.org (for windows)
 
 For additional assistance with running these scripts or to request updates/changes or new scripts, contact [Kenna Customer Success](mailto:customersuccess@kennascurity.com).
-
-[To-Do List](./To-Do-List)
-
 
