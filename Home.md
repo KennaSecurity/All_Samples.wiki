@@ -16,7 +16,7 @@ Most of the scripts written here are in Ruby. You can run ruby from a desktop bu
 
 * Finally, the machine will need access to install ruby. 
   * https://www.ruby-lang.org
-  * https://rubygems.org
+  * https://rubygems.org (rest-client gem required)
   * https://rubyinstaller.org (for windows)
 
 For additional assistance with running these scripts or to request updates/changes or new scripts, contact [Kenna Customer Success](mailto:customersuccess@kennascurity.com).
